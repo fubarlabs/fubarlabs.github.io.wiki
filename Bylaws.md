@@ -1,107 +1,122 @@
-1. Overview¶
-1.1 Name¶
+1. Overview
+
+1.1 Name
 The name of the organization is Fair Use Building and Research (FUBAR) Labs. FUBAR Labs shall be a nonprofit organization under the laws of the State of New Jersey.
 
-1.2 Purposes of the Organization¶
+1.2 Purposes of the Organization
 The purpose of this organization is to promote and encourage technical, scientific, and artistic skills though individual projects, collaboration, and education.
 
-1.3 Limitation on Activities¶
+1.3 Limitation on Activities
 The activities of the organization shall be performed in service to and with guidance of the community of participants. Notwithstanding any other provisions of these Articles, the organization shall not carry on any activities not permitted to be carried on by an organization exempt from federal income tax under Section 501(c)(3) of the Code.
 
-2. Membership¶
-2.1 Membership Eligibility¶
+2. Membership
+
+2.1 Membership Eligibility
+
 Any person...
 
-at least 18 years of age
-dedicated to the purposes of the corporation, as defined in section 1.2, "Purposes", above
-having attended at least one published member meetings
-having been nominated by an existing Full Member and supported by a second Full Member
-having fully completed the application process, including all forms and payment of all applicable fees, as defined and published by the Board of Trustees
-having been approved by the Board of Trustees for member vote at a published member meeting
+* at least 18 years of age
+* dedicated to the purposes of the corporation, as defined in section 1.2, "Purposes", above
+* having attended at least one published member meetings
+* having been nominated by an existing Full Member and supported by a second Full Member
+* having fully completed the application process, including all forms and payment of all applicable fees, as defined and published by the Board of Trustees
+* having been approved by the Board of Trustees for member vote at a published member meeting
 
 ... shall be considered eligible for membership to the organization. And, having finally been approved by a vote of the membership as defined in section 4 of this document, shall be considered members of the organization, so long as they remain in good standing (as defined in this document), with all rights, privileges, and responsibilities conveyed within this document, as well as supplimentary policies and procedures defined by the Board of Trustees, within the class of membership (defined in this document) to which they choose to belong.
 
-2.2 Membership Classes¶
-2.2.1 Full Members¶
+2.2 Membership Classes
+
+2.2.1 Full Members
+
 The organization recognizes the rights of all key holding members to have 24-hour unattended access to the organization’s physical workspace, assuming it does not disrupt previously published and scheduled events. The organization also recognizes the rights of key holding members to vote in all elections opened to members.
 
-2.2.2 [Reserved] ¶
-2.2.3 Associate Members¶
+2.2.2 [Reserved] 
+
+2.2.3 Associate Members
+
 Associate membership, as approved by the Board of Trustees on a case-by-case basis, is granted access to the organization's facilities, in agreement with the terms defined by the Board of Trustees for the particular circumstances of the associate member in question. Associate Members do not have voting privileges. Associate members are subject to quarterly review by the Board of Trustees and can have their membership revoked at the discretion of the Board.
 
-2.3 Membership Rights and Responsibilities¶
-2.3.1 General Rights¶
+2.3 Membership Rights and Responsibilities
+
+2.3.1 General Rights
+
 All members have the right to be treated fairly, with respect, and without harassment or intimidation by fellow members, regardless of gender, sexual orientation, race, or religious affiliation.
 
-2.3.2 Voting Rights¶
+2.3.2 Voting Rights
+
 Member classes with voting rights, as defined in section 2.2 of this document, have the right to one vote each on:
-The election of the officers
-any election to change the function (merger, closure) of the organization
-acceptance and termination of memberships
-any issue put before the membership by the Board of Trustees
+* The election of the officers
+* any election to change the function (merger, closure) of the organization
+* acceptance and termination of memberships
+* any issue put before the membership by the Board of Trustees
 
-2.3.3 Meeting Participation Rights¶
-All member classes have the right to:
-attend all Member and Board of Trustee meetings
-reasonably and respectfully express their opinions on the affairs and direction of the organization
+2.3.3 Meeting Participation Rights
+* All member classes have the right to:
+* attend all Member and Board of Trustee meetings
+* reasonably and respectfully express their opinions on the affairs and direction of the organization
 
-2.3.4 Resource Access Rights¶
-Having paid any applicable fees, members will have varying rights, as defined by the Board of Trustees, to access the organization's resources, both physical and electronic, such as:
-Tools
-Supplies
-Storage
-Electronic Resources
+2.3.4 Resource Access Rights
+* Having paid any applicable fees, members will have varying rights, as defined by the Board of Trustees, to access the organization's resources, both physical and electronic, such as:
+* Tools
+* Supplies
+* Storage
+* Electronic Resources
 
 ...provided they can prove they can do so safely and without interfering with the rights and enjoyment of others.
 
-2.3.4 Member Responsibilities¶
-It is considered the responsibility of all members of the organization to:
-pay in a timely manner monthly dues as determined by the officers
-respect the rights of other members
-timely communicate any changes in their membership status
-provide their current address, contact information, and preferred email address for electronic receipt of communications
-provide current contact information for use in case of emergency
-provide any information they wish to have conveyed to medical personell in case of emergency
-reasonably attempt to attend regularly scheduled member meetings and thoughtfully contribute to FUBAR Labs direction and policies
-support the purposes of the organization
-act in a reasonably safe manner
-properly caring for the equipment and other resources of the organization
-keeping the work areas and equipment reasonably clean and organized
-correct or report any unreasonably unsafe activities and/or equipment
-understand that the due to the nature of the organization, participation within the organization is not without risk of physical harm
-obey the rules and polices set forth by the officers, such as a noise curfew
-obey all applicable laws
+2.3.4 Member Responsibilities
 
-2.4 Termination of Membership¶
+It is considered the responsibility of all members of the organization to:
+
+* pay in a timely manner monthly dues as determined by the officers
+* respect the rights of other members
+* timely communicate any changes in their membership status
+* provide their current address, contact information, and preferred email address for electronic receipt of communications
+* provide current contact information for use in case of emergency
+* provide any information they wish to have conveyed to medical personell in case of emergency
+* reasonably attempt to attend regularly scheduled member meetings and thoughtfully contribute to FUBAR Labs direction and policies
+* support the purposes of the organization
+* act in a reasonably safe manner
+* properly caring for the equipment and other resources of the organization
+* keeping the work areas and equipment reasonably clean and organized
+* correct or report any unreasonably unsafe activities and/or equipment
+* understand that the due to the nature of the organization, participation within the organization is not without risk of physical harm
+* obey the rules and polices set forth by the officers, such as a noise curfew
+* obey all applicable laws
+
+2.4 Termination of Membership
+
 2.4.1 It is okay for a member to voluntarily leave the organization at any point, and for any reason.
 
 2.4.2 A person ceases to be a member of the organization, and forfeits all rights to the organization:
-by delivering their resignation in writing to the officer
-on their death
-on being expelled
-having been a member not in good standing for three consecutive months, except by special arrangement at the discretion of the Board of Trustees
+* by delivering their resignation in writing to the officer
+* on their death
+* on being expelled
+* having been a member not in good standing for three consecutive months, except by special arrangement at the discretion of the Board of Trustees
 
 2.4.3 Resignation shall not relieve a member of unpaid dues or other monies owed.
 
 2.4.4 Membership may also be terminated for any reason by resolution passed by more than three quarters (75%) of the voting members present:
-Notice of termination shall be given by any method reasonably expected to provide actual notice to the member
-A brief statement of the reasons for the proposed expulsion must accompany the notice of an expulsion
-The member shall be given an opportunity to be heard, either orally or in writing, before the effective date of the proposed termination.
-The hearing shall be held, or the written statement considered, by the members.
-The members shall then vote on whether the membership is to be terminated.
+* Notice of termination shall be given by any method reasonably expected to provide actual notice to the member
+* A brief statement of the reasons for the proposed expulsion must accompany the notice of an expulsion
+* The member shall be given an opportunity to be heard, either orally or in writing, before the effective date of the proposed termination.
+* The hearing shall be held, or the written statement considered, by the members.
+* The members shall then vote on whether the membership is to be terminated.
 
 2.4.5 The organization reservers the right to limit the membership based on the capacity of the space.
 
 2.4.6 Upon resignation or termination, former members will:
-forfeit their rights to the resources and facilities of the organization, and must return any method(s) of access in their possession to an officer (or an agent designated by the officers for this purpose),
-remove any of their property within 30 days, after which time any items will become the property of the organization
+* forfeit their rights to the resources and facilities of the organization, and must return any method(s) of access in their possession to an officer (or an agent designated by the officers for this purpose),
+* remove any of their property within 30 days, after which time any items will become the property of the organization
 
-2.5 Suspension of Membership¶
+2.5 Suspension of Membership
+
 2.5.1 Membership may be suspended by the officers for non-payment of dues
 
 2.5.2 Any suspended member may restore their membership within 90 days after suspension upon payment of dues owed and payable through one month beyond the end of the suspension period.
 
-2.6 Dues¶
+2.6 Dues
+
 2.6.1 The Board of Trustees shall determine the amount and frequency of dues for Full Members such that the organization shall be financially sustained. 
 
 2.6.2 Dues for Associate Members shall be determined, on a case-by-case basis, such that they are less than the dues for members, so that, for example, the dues may be reasonably affordable to students, or otherwise help advance the purposes of the organization.
@@ -112,8 +127,10 @@ remove any of their property within 30 days, after which time any items will bec
 
 2.6.5 Any changes in due payment structures will be published at least 30 days in advance by the Board of Trustees
 
-3. Meetings¶
-3.1 Regular Meetings¶
+3. Meetings
+
+3.1 Regular Meetings
+
 3.1.1 Regular Meetings of the membership shall be held on a monthly basis to keep the members involved and informed on activities and in ongoing decisions involving the organization
 
 3.1.2 The meeting shall be held at the registered address or at a location determined and published by the officers.
