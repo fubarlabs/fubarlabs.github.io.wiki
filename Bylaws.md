@@ -137,16 +137,17 @@ It is considered the responsibility of all members of the organization to:
 
 3.1.3 Voting on eligible candidates for membership shall be held at regular meetings
 
-3.2 Annual Meetings¶
+3.2 Annual Meetings
+
 3.2.1. An annual meeting of members shall be held in the month of December, beginning in 2013. The officers shall fix the date, time, and location.
 
 3.2.2. The officers shall notify members as provided in the section of these bylaws entitled Notice of Meetings.
 
 3.2.3. Annual Meetings of the Membership exist in order to:
-comply with legal requirements,
-elect the officers,
-receive reports on the budget and activities of the organization,
-any other issues that members have placed before the membership to be discussed at the annual meeting, pursuant to the proposal and voting rules stated in these bylaws for Votes of the Membership.
+* comply with legal requirements,
+* elect the officers,
+* receive reports on the budget and activities of the organization,
+* any other issues that members have placed before the membership to be discussed at the annual meeting, pursuant to the proposal and voting rules stated in these bylaws for Votes of the Membership.
 
 3.2.4. The date, time and place of the annual meeting must be announced so as to give reasonable notice to members as described in the section of these bylaws entitled Notice of Meetings.
 
@@ -156,7 +157,8 @@ any other issues that members have placed before the membership to be discussed 
 
 3.2.7. In absence of a quorum, no formal action shall be taken except to adjourn the meeting to a subsequent date.
 
-3.3 Notice of Meetings¶
+3.3 Notice of Meetings
+
 3.3.1 Notice of annual meetings of members, shall be written and shall be given at least 10 but no more than 60 days before the meeting date.
 
 3.3.2 Notice of regular meetings may be given personally, by email, or any other means reasonably calculated to provide actual notice to all members. If email is used, notice shall be sent to the member at his or her email address shown in the organization's membership records.
@@ -171,54 +173,70 @@ any other issues that members have placed before the membership to be discussed 
 
 3.3.7 Announcements regarding changes to meeting date, time, or venue shall be made to the entire membership with a minimum of 48 hours notice.
 
-3.4 Remote Attendance¶
+3.4 Remote Attendance
+
 3.4.1 Members may participate in a meeting through use of conference telephone, electronic video screen communication, electronic chat, or other communications equipment so long as all of the following apply:
 each member participating in the meeting can communicate with all of the other members concurrently;
 each member is provided with the means of participating in all matters under consideration, including the capacity to propose, or to interpose an objection to, a specific action to be taken by the corporation; and
 the organization verifies that (i) a person communicating by telephone, electronic video screen, or other communications equipment is a member with voting privileges, and (ii) all motions, votes, or other actions required to be made by a member were actually made by a member and not by someone who is not entitled to participate as a member.
 
-3.5 Application of Rules for Meetings¶
+3.5 Application of Rules for Meetings
+
 3.5.1 The rules contained in Robert’s Rules of Order, latest edition, shall govern meetings when not in conflict with the bylaws, rules of order, standing rules, or any other rules of the organization.
 
-4. Votes of the Membership¶
+4. Votes of the Membership
+
 4.1 When a quorum is present, all issues, except when otherwise specified in these bylaws, shall be decided by affirmative vote of more than one half (50%) of the voting members present.
 
-4.2 Quorum¶
+4.2 Quorum
+
 4.2.1 Quorum for a vote of the membership shall require the presence of at least half (50%) of the officers and any number of voting eligible members in attendance.
 
 4.2.2 For the purposes of calculating the quorum, properly submitted proxy statements by members shall count as attendance, along with those submitted via authenticated online attendance.
 
-5. Elected Officers¶
-5.1 Offices¶
-5.1.1 President ¶
+5. Elected Officers
+
+5.1 Offices
+
+5.1.1 President
+
 The President shall preside over all meetings of the membership. He or she also serves as a representative of FUBAR Labs to the public, and in all functions where a President may be called for by law or any other outside requirements. The president is responsible for making sure that the organization files its annual report, and any other papers required to maintain legal nonprofit status by the law of New Jersey or Federal law.
 
-5.1.2 Vice President¶
+5.1.2 Vice President
+
 In the event that the President cannot fulfill their responsibilities at any meeting or function, it is the responsibility of the Vice President to fulfill the obligations of the President. They are responsible for maintaining the externally facing calendar and communications around events including the organization’s calendar.
 
-5.1.3 Secretary¶
+5.1.3 Secretary
+
 The Secretary shall be responsible for recording all minutes of all official meetings of the membership and the officers. The Secretary must make available these minutes in the private area of our website.
 
-5.1.4 Treasurer¶
+5.1.4 Treasurer
 The Treasurer is responsible for monitoring all financial assets of FUBAR Labs. This includes but is not restricted to the collection of membership dues, the payment of rent and utilities for any space leased by FUBAR Labs, the disbursement and reimbursement of funds authorized to be spent under the procedures detailed in these bylaws.
 
-5.1.5 Trustees¶
+5.1.5 Trustees
+
 The Trustees have no specific role within the officers, but are there to provide additional expertise, perspective, and balance on matters around FUBAR Labs to the other officers. The number of Trustees shall be limited to three (3).
 
-5.2 Eligibility¶
+5.2 Eligibility
+
 In order to be eligible to be nominated, a person must be Full Member as defined in these bylaws.
 
-5.3 Nomination¶
+5.3 Nomination
+
 Any Full Member has the right to nominate an eligible person for office. Only the nominated candidate can un-nominate themselves. All nominations for the office positions are due one week before the annual meeting. If only one person is timely nominated to run for an office and accepts such nomination, he or she shall run unopposed. If no person is timely nominated to run for an office and accepts such nomination, nominations for that postion may be made at the annual meeting, in person, bore the vote. If nobody is nominated in this way, the person holding the office may choose to continue in his or her position.
 
-5.4 Elections¶
+5.4 Elections
+
 Elections for officers shall be held every year at the annual meeting of members, as defined in these bylaws. 
 
-5.5 Resignations and Terminations¶
+5.5 Resignations and Terminations
+
 Any officer may resign at any time by written notice delivered to the President or Secretary of the organization. A resignation is effective when the notice is delivered unless the notice specifies a future date. The pending vacancy may be filled before the effective date, but the successor shall not take office until the effective date. In the event that an officer resigns, members shall elect a replacement using the membership voting procedure defined in these bylaws. Nominations for people to run to replace the officer who has resigned shall open when the officer tenders his resignation, and remain open for one week. Members shall elect the replacement officer among the candidates who have been nominated and accepted their nomination, using the Votes of the Membership procedures in these bylaws. The replacement officer’s term shall last until new officers are elected at the next Annual Meeting.
 
-5.6 Term¶
+5.6 Term
+
 An officer's term shall expire at the Annual Meeting following their election. There is no limit to the number of terms a person can hold an officers position for.
 
-6. Conflict of Interest¶
+6. Conflict of Interest
+
 Any member who has a financial, personal, or official interest in, or conflict (or appearance of a conflict) with any matter pending before the officers or members, of such nature that it prevents or may prevent that member from acting on the matter in an impartial manner, will offer to the officers to voluntarily excuse him/herself and will vacate his seat and refrain from discussion and voting on said item. 
