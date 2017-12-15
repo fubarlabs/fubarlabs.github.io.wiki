@@ -1,6 +1,6 @@
-=<span style="color: #0ce82f;">Welcome to the FUBAR Wiki</span>= 
+# Welcome to the FUBAR Wiki
 
-==Organizational Documents== 
-* [[@Bylaws]]
-==Space Guidelines== 
+## Organizational Documents 
+* [Bylaws](Bylaws)
+## Space Guidelines 
 * [[@Courtesy|Common Courtesy Guidelines]]
