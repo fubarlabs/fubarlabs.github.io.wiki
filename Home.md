@@ -2,7 +2,6 @@
 
 ## Organizational Documents 
 * [Bylaws](Bylaws)
-* [Minutes](Meeting Minutes)
 ## Space Guidelines 
 * [[@Courtesy|Common Courtesy Guidelines]]
 ## Tool Guides
