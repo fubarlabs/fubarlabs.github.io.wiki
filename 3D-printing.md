@@ -15,6 +15,11 @@ This is an outline WIP for the FUBAR 3d printing resources.  Will be filled in o
 General use policies to avoid issues 
 ### Model files
 _**todo**_, What types, where to find, tips for model design,  Gotcha's with broken models
+* [Thingiverse (repository of models, YMMV)](https://www.thingiverse.com)
+List of software to create your own models
+* [Autodesk Tinkercad (simple online CAD)](www.tinkercad.com)
+* [Autodesk Fusion360 (Advanced but free use for "hobbyists")"](https://www.autodesk.com/products/fusion-360/free-trial)
+* [Open SCAD](http://www.openscad.org/)
 ### CURA software (Slicer / printer control)
 _**todo**_, General use, profiles, and printer control
 ### Filament
