@@ -15,16 +15,16 @@ FUBAR has several FDM 3d printers.  These printers are all RepRap derivative pri
 ### Printer etiquette
 General use policies to avoid issues 
 ### Model files
-3d printer model files are 2d meshes that enclose a 3d space.  The most common file type is *.stl (stereo-lithography).  Many CAD programs and 3d design programs can create these meshes.  A gotca with these files is "holes", if the mesh doesn't completely enclose a 3d space the printer control software will not properly print your model.  Generally the slicer will warn you about this.<br>
+3d printer model files are 2d meshes that enclose a 3d space.  The most common file type is *.stl (stereo-lithography).  Many CAD programs and 3d design programs can create these meshes.  A gotca with these files is "holes", if the mesh doesn't completely enclose a 3d space the printer control software will not properly print your model.  Generally the slicer will warn you about this.<br><br>
 **Some places to find models and software for model design**
 * [Thingiverse (repository of models, YMMV)](https://www.thingiverse.com)<br><br>
-**List of software to create your own models**
+**List of software to create your own models**<br>
 * [Autodesk Tinkercad (simple online CAD)](www.tinkercad.com)
 * [Autodesk Fusion360 (Advanced but free use for "hobbyists")"](https://www.autodesk.com/products/fusion-360/free-trial)
 * [Open SCAD (open source CLI CAD)](http://www.openscad.org/)
 * [Blender (Not CAD, but more general purpose open source 3d software)](https://www.blender.org/)
 ### CURA software (Slicer / printer control)
-_**todo**_, General use, profiles, and printer control<br>[Cura](https://ultimaker.com/en/resources/16587-advanced) is a opensource slicer and G-code sender.  The slicer component turns the model into instructions (G-code) to send to the printer.  These instruction can be streamed to the printer or save to file to be streamed by another program.  We also have one of the printers controlled by octoprint.  Ensure that model that are sliced for the I3 run off of octoprint are not sliced using the setting for the Lulzbot
+_**todo**_, General use, profiles, and printer control<br>[Cura](https://ultimaker.com/en/resources/16587-advanced) is a opensource slicer and G-code sender.  The slicer component turns the model into instructions (G-code) to send to the printer.  These instruction can be streamed to the printer or save to file to be streamed by another program.  We also have one of the printers controlled by [Octoprint](https://octoprint.org/).  Ensure that models that are sliced for the I3 run off of Octoprint are not sliced using the setting for the Lulzbot
 
 ### Filament
 _**todo**_, Materials (PLA, ABS, other) pros and cons.  Where to get, loading, and storage
