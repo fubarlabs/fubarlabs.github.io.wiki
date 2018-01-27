@@ -2,8 +2,8 @@
 ***
 
 ## 3d printing overview
-This is an outline WIP for the FUBAR 3d printing resources.  Will be filled in over time.
-FUBAR has several FDM 3d printers.  These printers are all RepRap derivative printer that are an open source hardware / software design.  We are using CURA as the slicer / G-code sender for the printers.  We also have one printer setup with Octoprint as the printer controller
+
+FUBAR has several working FDM 3d printers.  These printers are all [Reprap](http://reprap.org/) derivative printers that are an open source hardware / software design.  We are using CURA as the slicer / G-code sender for the printers.  We also have one printer setup with Octoprint as the printer controller
 ***
 
 ## FUBAR Printers (working)
