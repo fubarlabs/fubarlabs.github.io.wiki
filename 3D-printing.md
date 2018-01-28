@@ -7,7 +7,7 @@ FUBAR has several working FDM 3d printers.  These printers are all [Reprap](http
 ***
 
 ## FUBAR Printers (working)
-* Lulzbot Mini<br> 3mm filament, auto bed leveling. All metal hotend, Can go to 300 c
+* Lulzbot Mini<br> 3mm filament, auto bed leveling. All metal hotend, Can go to 300 c ![Lulzbot](https://github.com/fubarlabs/Wiki_images/blob/master/Lulzbot-mini.jpg)
 * Monoprice I3 (high temp)<br> Enclosed with all metal hotend.  Can go up to 300 c
 * Monoprice I3 (low temp)<br> Up to 245 c
 
