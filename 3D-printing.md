@@ -24,13 +24,13 @@ General use policies to avoid issues
 * [Open SCAD (open source CLI CAD)](http://www.openscad.org/)
 * [Blender (Not CAD, but more general purpose open source 3d software)](https://www.blender.org/)
 ### CURA software (Slicer / printer control)
-<p>[Cura](https://ultimaker.com/en/resources/16587-advanced) is a opensource slicer and G-code sender.  The slicer component turns the model into instructions (G-code) to send to the printer.  These instruction can be streamed to the printer or save to file to be streamed by another program.  We also have one of the printers controlled by [Octoprint](https://octoprint.org/).  Ensure that models that are sliced for the I3 run off of Octoprint are not sliced using the setting for the Lulzbot</p>
+[Cura](https://ultimaker.com/en/resources/16587-advanced) is a opensource slicer and G-code sender.  The slicer component turns the model into instructions (G-code) to send to the printer.  These instruction can be streamed to the printer or save to file to be streamed by another program.  We also have one of the printers controlled by [Octoprint](https://octoprint.org/).  Ensure that models that are sliced for the I3 run off of Octoprint are not sliced using the setting for the Lulzbot
 <p>The Cura slicer uses profiles (stored with the *.ini filespec) to determine setting such as extrusion and bed temperature, layer height, infill, print speeds, and other things specific to material and print quality.  We strongly suggest asking someone with expertise for the proper profile to use for the material used to print</p>
 
 ### Filament
 _**todo**_, Materials (PLA, ABS, other) pros and cons.  Where to get, loading, and storage<p>The printer can use a variety of different thermoplastics such as ABS, PLA, PET, HIPS, (polystyrene), Nylon and others.  The most common plastics used are PLA and ABS, We recommend printing with PLA unless it's properties don't suit your application (i.e. exposure to high heat or need for high strength</p>
 ### Table of plastics
-* PLA - Polylactic Acid: Melts at ~200 c, good layer bonding and no warping as it cools, this generally gives good quality results.  PLA+ is as strong as ABS or stronger.
+* PLA - Polylactic Acid: Melts at ~200 c, good layer bonding and no warping as it cools, this generally gives good quality results.  PLA+ is as strong as ABS or stronger, all PLA is made from corn and non toxic.
 * ABS - Common plastic for all sorts of injection molded product Melts at ~240 c, Stronger then regular PLA and relatively heat resistant.  Can have warping and layer bonding issues esp if not kept in temp controlled build chamber.
 
 The Lulzbot uses 3 mm filament, I3 uses 1.75 mm.  Although one might be able to load 1.75 into the Lulzbot you will not get good results.</p>
