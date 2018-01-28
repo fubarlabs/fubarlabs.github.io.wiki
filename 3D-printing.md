@@ -28,7 +28,8 @@ General use policies to avoid issues
 <p>The Cura slicer uses profiles (stored with the *.ini filespec) to determine setting such as extrusion and bed temperature, layer height, infill, print speeds, and other things specific to material and print quality.  We strongly suggest asking someone with expertise for the proper profile to use for the material used to print</p>
 
 ### Filament
-_**todo**_, Materials (PLA, ABS, other) pros and cons.  Where to get, loading, and storage<p>The printer can use a variety of different thermoplastics such as ABS, PLA, PET, HIPS, (polystyrene), Nylon and others.  The most common plastics used are PLA and ABS, We recommend printing with PLA unless it's properties don't suit your application (i.e. exposure to high heat or need for high strength</p>## table of plastics
+_**todo**_, Materials (PLA, ABS, other) pros and cons.  Where to get, loading, and storage<p>The printer can use a variety of different thermoplastics such as ABS, PLA, PET, HIPS, (polystyrene), Nylon and others.  The most common plastics used are PLA and ABS, We recommend printing with PLA unless it's properties don't suit your application (i.e. exposure to high heat or need for high strength</p>
+### Table of plastics
 * PLA - Polylactic Acid: Melts at ~200 c, good layer bonding and no warping as it cools, this generally gives good quality results.  PLA+ is as strong as ABS or stronger.
 * ABS - Common plastic for all sorts of injection molded product Melts at ~240 c, Stronger then regular PLA and relatively heat resistant.  Can have warping and layer bonding issues esp if not kept in temp controlled build chamber.
 
