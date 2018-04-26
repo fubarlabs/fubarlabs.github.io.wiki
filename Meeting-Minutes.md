@@ -2,7 +2,7 @@
 This page contains minutes from recent officer and member meetings at Fubar Labs.
 
 
-[Officers Meeting: March 27, 2018]()
+[Officers Meeting: March 27, 2018](Officers-Meeting-March-27,-2018)
 
 [Member Meeting: April 3rd, 2018](Member-Meeting-April-3,-2018)
 
