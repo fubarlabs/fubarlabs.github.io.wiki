@@ -1,4 +1,8 @@
 # Minutes from recent officer and member meetings at Fubar Labs.
+## 2017
+### December
+[Officers Meeting: December 19th, 2017](Officer-Meeting-December-19,-2017)
+
 ## 2018
 ### January
 [Member Meeting: January 2nd, 2018](Member-Meeting-January-2,-2018)
