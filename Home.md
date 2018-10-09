@@ -2,7 +2,7 @@
 
 ## Organizational Documents 
 * [[Bylaws|Bylaws]]
-* [[Common Courtesy Rules|Common-Courtesy-Guidelines]]
+* [[Common Courtesy Guidelines|Common-Courtesy-Guidelines]]
 * [[Shop Rules|ShopRules]]
 * [[Election Procedures|ElectionProcedures]]
 ## Tool Guides
