@@ -8,7 +8,7 @@
 * [[Election Procedures|ElectionProcedures]]
 
 ## Forms
-* [Membership Application](https://docs.google.com/document/d/1DPWLRXLa9BJA8wleebyXLTgDoERzgLIhNggmcAqbav0/)
+* [Membership Application](https://github.com/fubarlabs/fubarlabs.github.io/raw/master/FUBAR%20Membership%20Application%20and%20Intro%20Form.pdf)
 * [Workshop Proposal](https://github.com/fubarlabs/fubarlabs.github.io/raw/master/FUBARWorkshopProposalFormRv3.pdf)
 
 ## Tool Guides
