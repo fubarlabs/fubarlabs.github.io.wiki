@@ -8,7 +8,7 @@
 * [[Election Procedures|ElectionProcedures]]
 
 ## Forms
-[Membership Application](https://docs.google.com/document/d/1DPWLRXLa9BJA8wleebyXLTgDoERzgLIhNggmcAqbav0/)
+* [Membership Application](https://docs.google.com/document/d/1DPWLRXLa9BJA8wleebyXLTgDoERzgLIhNggmcAqbav0/)
 
 ## Tool Guides
 * [3d printers](3D-printing)
