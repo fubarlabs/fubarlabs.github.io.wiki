@@ -16,5 +16,6 @@
 1. Keep noise to a minimum while any published events are active.
 1. You must stop working if you are informed by any member that you are violating any rules or are working unsafely.
 
+***
 
 **Members**: If you would like your own safety glasses to keep, ask the Shop Foreman
