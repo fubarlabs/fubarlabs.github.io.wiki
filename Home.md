@@ -1,9 +1,9 @@
 # Welcome to the FUBAR Wiki
 
 ## Organizational Documents 
-* [Bylaws](Bylaws)
-* [[Courtesy|Common Courtesy Rules]]
-* [[ShopRules|Shop Rules]]
-* [[ElectionProcedures|Election Procedures]]
+* [[Bylaws|Bylaws]]
+* [[Common Courtesy Rules|Courtesy]]
+* [[Shop Rules|ShopRules]]
+* [[Election Procedures|ElectionProcedures]]
 ## Tool Guides
 * [3d printers](3D-printing)
