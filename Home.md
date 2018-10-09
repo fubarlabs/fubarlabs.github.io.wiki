@@ -6,5 +6,9 @@
 * [[Common Courtesy Guidelines|Common-Courtesy-Guidelines]]
 * [[Shop Rules|ShopRules]]
 * [[Election Procedures|ElectionProcedures]]
+
+## Forms
+[Membership Application](https://docs.google.com/document/d/1DPWLRXLa9BJA8wleebyXLTgDoERzgLIhNggmcAqbav0/)
+
 ## Tool Guides
 * [3d printers](3D-printing)
