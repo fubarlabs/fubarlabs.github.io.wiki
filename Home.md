@@ -2,7 +2,7 @@
 
 ## Organizational Documents 
 * [Bylaws](Bylaws)
-## Space Guidelines 
-* [[Courtesy|Common Courtesy Guidelines]]
+* [[Courtesy|Common Courtesy Rules]]
+* [ShopRules](Shop Rules)
 ## Tool Guides
 * [3d printers](3D-printing)
