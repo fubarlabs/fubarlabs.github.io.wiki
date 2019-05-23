@@ -54,3 +54,13 @@ Neil wants to schedule classes for mid June - July.
 Neil will do fusion classes on Wednesdays, dates tbd. 
 
 Phil will do screen printing in August and maybe vector design/vinyl cutting/etching. These classes will be for the women's maker group, but if they go well, they can be held again for general public. 
+
+We need to schedule a cleanup day (or a series of cleanup days). 
+
+Jean might do a sewing class in July
+
+Jenny will do a class on intro to linux with raspberry pi, contingent on cleanup day. 
+
+Adam might do an SDR class.
+
+Eric P has offered to do pen turning classes.
