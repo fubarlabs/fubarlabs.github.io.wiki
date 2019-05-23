@@ -1,6 +1,6 @@
 # Officer and Trustee Meeting
 May 21, 2019
-Minutes of the Regular Meeting of the Board of Trustees of Fair Use Building and Research Labs A New Jersey Nonprofit Organization held December 19, 2017 at the Organization's space. The meeting was brought to order at 7:59 pm by Adam Tannir, Chairperson and President. Quorum was established.
+Minutes of the Regular Meeting of the Board of Trustees of Fair Use Building and Research Labs A New Jersey Nonprofit Organization held May 21, 2019 at the Organization's space. The meeting was brought to order at 7:59 pm by Adam Tannir, Chairperson and President. Quorum was established.
 
 The following board members were present:
 
