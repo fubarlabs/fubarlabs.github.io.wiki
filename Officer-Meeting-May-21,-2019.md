@@ -47,3 +47,10 @@ Fire extinguishers in the space are compliant now.
 Eric rearranged the bins so that former members stuff is on top of the storage rack, but it is still taking up space. We will send out an email saying that if the stuff is not gone by the June member meeting, it will be up for grabs, and then thrown out. Beth, Star, Paul, Jess and Jason B are the people who need to pick up stuff. 
 
 Vote to agree on disposing of ex-member stuff- Unanimous yes.
+
+### June/July Classes and Events- Neil
+Neil wants to schedule classes for mid June - July. 
+
+Neil will do fusion classes on Wednesdays, dates tbd. 
+
+Phil will do screen printing in August and maybe vector design/vinyl cutting/etching. These classes will be for the women's maker group, but if they go well, they can be held again for general public. 
