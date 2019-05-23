@@ -88,4 +88,5 @@ Prep for the class will happen this Sunday before open hack (Sunday, May 26th).
 * Chris Wassif: previously approved
 
 Meeting adjourned at 10:13pm
+
 Jenny Shane Secretary
