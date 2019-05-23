@@ -4,15 +4,15 @@ Minutes of the Regular Meeting of the Board of Trustees of Fair Use Building and
 
 The following board members were present:
 
-*Adam Tannir, President
-*Neil Flynn, Vice President
-*Jenny Shane, Secretary
-*Eric Rivas, Treasurer
-*Zoltan Sisko, Trustee
-*Jean Consorti, Trustee
+* Adam Tannir, President
+* Neil Flynn, Vice President
+* Jenny Shane, Secretary
+* Eric Rivas, Treasurer
+* Zoltan Sisko, Trustee
+* Jean Consorti, Trustee
 
 The following board members were absent:
-*Rick Anderson, Trustee
+* Rick Anderson, Trustee
 
 The following members were present: JB Kauzya, Kung Lo, Phil Gilhaus
 
