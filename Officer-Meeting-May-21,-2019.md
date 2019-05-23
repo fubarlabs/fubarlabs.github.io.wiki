@@ -25,10 +25,15 @@ Nothing to Report
 Nothing to Report
 ### Treasurer
 Membership dues: four members overdue.
+
 Currently, we have 23 full members, 2 remote members and 2 associate members.
+
 We have $12,047.83 in checking, $1000.17 in savings, $355.60 in paypal. $13403.60 in total, but that does not take into account May rent. The landlord has been having problems with their mail, and therefore issues with rent checks. 
+
 According to the bookkeeper, books are completed for the past two years, and they submitted our taxes. They haven't billed us yet. They are also going to do our books going forward for $200/month. 
+
 Phil should keep bothering Eric for hard numbers on our current monthly shortfall.
+
 Eric updated the website and attempted to fix the WiFi. Let him know if there are connectivity problems. 
 ### Shop Foreman
 Things are ok. Added a new socket holder- holds both english and metric, all labeled, missing sockets replaced. 
