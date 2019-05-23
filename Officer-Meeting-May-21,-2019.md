@@ -1,0 +1,39 @@
+# Officer and Trustee Meeting
+May 21, 2019
+Minutes of the Regular Meeting of the Board of Trustees of Fair Use Building and Research Labs A New Jersey Nonprofit Organization held December 19, 2017 at the Organization's space. The meeting was brought to order at 7:59 pm by Adam Tannir, Chairperson and President. Quorum was established.
+
+The following board members were present:
+
+*Adam Tannir, President
+*Neil Flynn, Vice President
+*Jenny Shane, Secretary
+*Eric Rivas, Treasurer
+*Zoltan Sisko, Trustee
+*Jean Consorti, Trustee
+
+The following board members were absent:
+*Rick Anderson, Trustee
+
+The following members were present: JB Kauzya, Kung Lo, Phil Gilhaus
+
+## Reports
+### President
+Nothing to Report
+### Vice President
+Nothing to Report
+### Secretary
+Nothing to Report
+### Treasurer
+Membership dues: four members overdue.
+Currently, we have 23 full members, 2 remote members and 2 associate members.
+We have $12,047.83 in checking, $1000.17 in savings, $355.60 in paypal. $13403.60 in total, but that does not take into account May rent. The landlord has been having problems with their mail, and therefore issues with rent checks. 
+According to the bookkeeper, books are completed for the past two years, and they submitted our taxes. They haven't billed us yet. They are also going to do our books going forward for $200/month. 
+Phil should keep bothering Eric for hard numbers on our current monthly shortfall.
+Eric updated the website and attempted to fix the WiFi. Let him know if there are connectivity problems. 
+### Shop Foreman
+Things are ok. Added a new socket holder- holds both english and metric, all labeled, missing sockets replaced. 
+
+## Space Stuff
+### Code of Conduct- Phil
+Phil is drafting a proposed code of conduct which would be supported with an amendment to the bylaws. The proposed amendment would empower trustees and officers to hold hearings on infractions of the code of conduct, and would extend causes of suspension to include violations of the code of conduct. The amendment will also
+include provisions to change the code of conduct. Phil will provide a draft before the next officers meeting. This will be discussed in detail at the June officers' meeting, and brought up at the July member meeting. We will provide a copy of the code of conduct to new members.
