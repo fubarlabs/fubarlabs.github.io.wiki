@@ -66,4 +66,26 @@ Jenny will do a class on intro to linux with raspberry pi, contingent on cleanup
 Adam might do an SDR class.
 
 Eric P has offered to do pen turning classes.
+### info@fubarlabs.org Responses- Jean
+Eric and Phil will work on implementing a long term solution (some sort of ticketing system?), but in the meantime, we need to get better at responding to things and calling our responses in the officers slack channel. 
 
+Jenny will respond re: princeton public library raspberry pi class. 
+
+## Past Events
+### Bay Area Maker Faire
+Lessons were learned about shipping and planning ahead for packing. During off season, we should construct a box for any car we want to ship. 
+## Upcoming Events
+### Kansas City & Detroit Maker Faires
+Need to start planning for both, decide by the end of the week if we're going so that we can register. Kung is registering Fubar one for Kansas City.
+### Women's Maker Group Welding Class: Saturday, June 1
+Note: this is a private trial session. Future iterations of the class may be open to the public.
+Prep for the class will happen this Sunday before open hack (Sunday, May 26th). 
+## Membership
+### Pending
+* Protean Gist Solutions: Brandon Cook (pursuing associate membership) 5 aye, 1 nay
+* Martin Harriss: unanimous yes
+* Bob Miller: unanimous yes
+* Chris Wassif: previously approved
+
+Meeting adjourned at 10:13pm
+Jenny Shane Secretary
