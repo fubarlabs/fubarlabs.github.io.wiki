@@ -20,3 +20,7 @@
 [Member Meeting: April 3rd, 2018](Member-Meeting-April-3,-2018)
 
 [Officers Meeting: April 17, 2018](Officers-Meeting-April-17,-2018)
+
+## 2019
+### May
+[Officers Meeting: May 21, 2019](Officer-Meeting-May-21,-2019)
