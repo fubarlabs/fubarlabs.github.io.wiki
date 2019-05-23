@@ -40,5 +40,10 @@ Things are ok. Added a new socket holder- holds both english and metric, all lab
 
 ## Space Stuff
 ### Code of Conduct- Phil
-Phil is drafting a proposed code of conduct which would be supported with an amendment to the bylaws. The proposed amendment would empower trustees and officers to hold hearings on infractions of the code of conduct, and would extend causes of suspension to include violations of the code of conduct. The amendment will also
-include provisions to change the code of conduct. Phil will provide a draft before the next officers meeting. This will be discussed in detail at the June officers' meeting, and brought up at the July member meeting. We will provide a copy of the code of conduct to new members.
+Phil is drafting a proposed code of conduct which would be supported with an amendment to the bylaws. The proposed amendment would empower trustees and officers to hold hearings on infractions of the code of conduct, and would extend causes of membership termination to include violations of the code of conduct. The amendment will also include provisions to change the code of conduct. Phil will provide a draft before the next officers meeting. This will be discussed in detail at the June officers' meeting, and brought up at the July member meeting. We will provide a copy of the code of conduct to new members.
+### Fire Extinguishers- Adam
+Fire extinguishers in the space are compliant now.
+### Former Members' Belongings- Eric
+Eric rearranged the bins so that former members stuff is on top of the storage rack, but it is still taking up space. We will send out an email saying that if the stuff is not gone by the June member meeting, it will be up for grabs, and then thrown out. Beth, Star, Paul, Jess and Jason B are the people who need to pick up stuff. 
+
+Vote to agree on disposing of ex-member stuff- Unanimous yes.
