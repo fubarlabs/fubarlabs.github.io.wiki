@@ -28,3 +28,5 @@
 [Member Meeting: May 7, 2019](Member-Meeting-May-7,-2019)
 
 [Officers Meeting: May 21, 2019](Officer-Meeting-May-21,-2019)
+### June
+[Member Meeting: June 4, 2019](Member-Meeting-June-4,-2019)
